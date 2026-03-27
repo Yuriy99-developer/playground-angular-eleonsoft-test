@@ -1,0 +1,19 @@
+.scores {
+    margin-top: 12px
+}
+
+.scores table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.scores th,
+.scores td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: left
+}
+
+.empty {
+    color: #777
+}

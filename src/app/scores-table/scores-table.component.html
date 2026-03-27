@@ -1,0 +1,24 @@
+<div class="scores">
+    <h3>Scores</h3>
+    <table *ngIf="scores.players().length; else empty">
+        <thead>
+            <tr>
+                <th>Full Name</th>
+                <th>Nickname</th>
+                <th>Level</th>
+                <th>Avg Accuracy</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let p of scores.players()">
+                <td>{{p.fullName}}</td>
+                <td>{{p.nickname}}</td>
+                <td>{{p.level}}</td>
+                <td>{{p.avgAccuracy | number:'1.1-1'}}%</td>
+            </tr>
+        </tbody>
+    </table>
+    <ng-template #empty>
+        <div class="empty">No players</div>
+    </ng-template>
+</div>
